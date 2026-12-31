@@ -253,12 +253,12 @@ main > section { animation: 0.5s ease-out 0s 1 normal none running pgin; }
 .st .top em { font-style: normal; color: rgb(255, 122, 61); }
 .st .pic { position: absolute; right: 5%; top: 19%; width: 44%; height: 66%; border-radius: 4cqw; background: var(--img) center/cover; border: 1px solid rgb(255, 122, 61); box-shadow: rgba(255, 106, 43, 0.4) 0px 0px 6cqw; }
 .st .say { position: absolute; left: 6%; top: 28%; width: 44%; }
-.view .st h4 { margin: 0px; font: 7cqw / 1.1 Anton, sans-serif; text-transform: uppercase; }
-.st h4 em { display: block; font-style: normal; color: rgb(255, 122, 61); }
+.view .st .h { margin: 0px; font: 7cqw / 1.1 Anton, sans-serif; text-transform: uppercase; }
+.st .h em { display: block; font-style: normal; color: rgb(255, 122, 61); }
 .view .st .go { display: inline-block; margin-top: 5cqw; padding: 1.8cqw 4cqw; border-radius: 99px; background: rgb(255, 122, 61); color: rgb(11, 11, 16); font-size: 3cqw; font-weight: 600; }
 .mob .st .top { top: 9%; font-size: 8cqw; }
 .mob .st .say { left: 7%; top: 17%; width: 86%; }
-.mob .view .st h4 { font-size: 14cqw; }
+.mob .view .st .h { font-size: 14cqw; }
 .mob .view .st .go { font-size: 7cqw; padding: 3cqw 7cqw; }
 .mob .st .pic { left: 7%; right: 7%; width: 86%; top: 57%; height: 38%; border-radius: 9cqw; }
 @media (prefers-reduced-motion: reduce){.view .sl.st0 { opacity: 1; }}
@@ -276,3 +276,5 @@ main > section { animation: 0.5s ease-out 0s 1 normal none running pgin; }
 .crumb,.legal a{color:#ff7a3d}.svcl{display:flex;flex-wrap:wrap;gap:16px;justify-content:center;padding:0 16px 40px}.svcl a{color:#ff7a3d}
 .legal h2{margin:34px 0 10px;font-size:clamp(1.8rem,5vw,2.6rem)}.legal h1{margin:10px 0}
 @media(max-width:800px){.hero .wrap{padding-bottom:calc(80vw + 80px)}}
+a:focus-visible,button:focus-visible,summary:focus-visible,input:focus-visible,textarea:focus-visible,.pick input:focus-visible+span{outline:3px solid #ff7a3d;outline-offset:3px}
+.res b{color:#a63c0a!important}
