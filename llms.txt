@@ -1,21 +1,21 @@
 # ORVYNT Web
 
-> Website design and management service based in Sri Lanka, for businesses.
+> Website design and management service based in Sri Lanka, for businesses that want to be easy to find and contact online.
 
 ## Services
-- Website design and redesign
-- Domain and hosting setup
-- Website management
+- [Website design](https://web.orvynt.online/website-design/): business websites, landing pages and portfolios.
+- [Website redesign](https://web.orvynt.online/website-redesign/): a new look and mobile layout fixes for an existing site.
+- [Website management](https://web.orvynt.online/website-management/): content updates, backups and regular checks.
+- [Domain and hosting help](https://web.orvynt.online/domain-hosting/): help with domain, hosting and going online.
 
-## Details
-- Price and delivery time depend on requirements and are confirmed in a written quote.
-- Refunds: can be requested within 3 days from the day the website goes online, not after. Legal rights are not affected.
+## Business details
+- Based in: Sri Lanka
 - Contact: WhatsApp +94 76 976 5948
-- Website: https://web.orvynt.online/
+- Enquiries: https://web.orvynt.online/#contact
+- Quotes: price and delivery time depend on requirements and are confirmed in writing.
 
-## Pages
-- [Website design](https://web.orvynt.online/website-design/): Business website design in Sri Lanka: pages planned around your brand that work on phones and computers.
-- [Website redesign](https://web.orvynt.online/website-redesign/): Give an existing website a fresh, clearer look that is easier to use on phones.
-- [Website management](https://web.orvynt.online/website-management/): Ongoing website updates, backups and checks so your site stays current.
-- [Domain and hosting help](https://web.orvynt.online/domain-hosting/): Help with choosing a domain and hosting and putting your website online.
-- [Contact](https://web.orvynt.online/#contact)
+## Policies
+- Payment: bank transfer.
+- Refunds: can be requested within 3 days from the day the website goes online, not after. Legal rights are not affected.
+- [Privacy policy](https://web.orvynt.online/#privacy)
+- [Terms of use](https://web.orvynt.online/#terms)

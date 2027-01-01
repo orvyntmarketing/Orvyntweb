@@ -1,4 +1,6 @@
-document.querySelector(".mob .view").innerHTML=document.querySelector(".pc .view").innerHTML;
+// Refuse to run inside another site's frame (clickjacking)
+if(top!==self){document.documentElement.hidden=true;throw new Error("framed")}
+document.querySelector(".mob .view").replaceChildren(...[...document.querySelector(".pc .view").children].map(n=>n.cloneNode(true)));
 
 const $=id=>document.getElementById(id);
 // Your WhatsApp number: country code then number, digits only, e.g. 9477XXXXXXX
@@ -9,7 +11,7 @@ if(!WHATSAPP){o.textContent="WhatsApp number is not set up yet.";return}
 const need=[...document.querySelectorAll(".pick input:checked")].map(i=>i.value).join(", ");
 const t=`New ORVYNT Web enquiry\nName: ${$("n").value.trim()}\nBusiness: ${$("br").value.trim()}\nNeeds: ${need||"not chosen"}\nGoal: ${$("m").value.trim()}`;
 const url="https://wa.me/"+WHATSAPP+"?text="+encodeURIComponent(t);
-const l=document.createElement("a");l.href=url;l.target="_blank";l.rel="noopener";l.textContent="Open WhatsApp";
+const l=document.createElement("a");l.href=url;l.target="_blank";l.rel="noopener noreferrer";l.textContent="Open WhatsApp";
 o.replaceChildren("Press send in WhatsApp to finish. Didn’t open? ",l);
 l.click()};
 
